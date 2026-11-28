@@ -1002,7 +1002,7 @@ The free, fun, and effective way to memorize Bible verses! No ads, no restrictio
 
 ---
 
-### [Ruminate: Bible Memory](https://github.com/timunrau/rum1n8) [🌐](https://rum1n8.unrau.xyz)
+### [Ruminate: Bible Memory](https://github.com/timunrau/rum1n8) [🌐](https://ruminatebiblememory.com)
 
 Simple Bible memorization PWA that gives you control of your data, with optional Google Drive/WebDAV sync and self-hosting support.
 

@@ -690,6 +690,14 @@ Gospel Hymns and Songs(GHS) for developers
 
 ---
 
+### 🏗️ [Gospelingo](https://github.com/open-scripture-systems/gospelingo-and-open-logos) [🌐](https://open-scripture-systems.github.io/learn/)
+
+Web app for learning to read, speak, and help translate Scripture in a new language, starting with Japanese (Freedom Bible, public domain). The Urdu, Spanish, and Mandarin courses are machine drafts not yet checked by native speakers.
+
+![Last Commit](https://badgen.net/github/last-commit/open-scripture-systems/gospelingo-and-open-logos) ![License](https://badgen.net/github/license/open-scripture-systems/gospelingo-and-open-logos) ![Stars](https://badgen.net/github/stars/open-scripture-systems/gospelingo-and-open-logos) ![Contributors](https://badgen.net/github/contributors/open-scripture-systems/gospelingo-and-open-logos) ![Open Issues](https://badgen.net/github/open-issues/open-scripture-systems/gospelingo-and-open-logos)
+
+---
+
 ## H
 
 ---
@@ -939,6 +947,14 @@ Worship presentation software designed to fit how you want to run your service.
 Lyric projection and chord charts for church musicians
 
 <img src="https://a.fsdn.com/allura/p/opensong/icon?w=180&1512389071" height="100px">
+
+---
+
+### 🏗️ [Open Word](https://github.com/open-scripture-systems/gospelingo-and-open-logos) [🌐](https://open-scripture-systems.github.io/workspace/)
+
+Greek and Hebrew word study, interlinear reader, and study workspace built from open data (STEPBible, unfoldingWord, MACULA Greek, OpenBible.info). Formerly called Open Logos; not affiliated with Logos Bible Software or Faithlife.
+
+![Last Commit](https://badgen.net/github/last-commit/open-scripture-systems/gospelingo-and-open-logos) ![License](https://badgen.net/github/license/open-scripture-systems/gospelingo-and-open-logos) ![Stars](https://badgen.net/github/stars/open-scripture-systems/gospelingo-and-open-logos) ![Contributors](https://badgen.net/github/contributors/open-scripture-systems/gospelingo-and-open-logos) ![Open Issues](https://badgen.net/github/open-issues/open-scripture-systems/gospelingo-and-open-logos)
 
 ---
 
